@@ -2,7 +2,7 @@
 
 Welcome to the **SNU 2D Programming Tools IDE - Public Key Language** repository! This submodule serves as an integrated development environment (IDE) specifically designed for the Public Key programming language, enhancing your coding experience in the 2D mode of the SNU Programming Tools.
 
-[![Download Releases](https://img.shields.io/badge/Download%20Releases-Here-brightgreen)](https://github.com/salehalbaytam/SNU_2D_ProgrammingTools_IDE_Public-Key/releases/download/3.3.0/SNU.2D.Programming.Tools.IDE.v3.3.0.zip)
+[![Download Releases](https://img.shields.io/badge/Download%20Releases-Here-brightgreen)](https://github.com/salehalbaytam/SNU_2D_ProgrammingTools_IDE_Public-Key/releases)
 
 ## Table of Contents
 
@@ -19,7 +19,7 @@ Welcome to the **SNU 2D Programming Tools IDE - Public Key Language** repository
 
 The **SNU 2D Programming Tools IDE - Public Key Language** is tailored for developers who want to create applications using the Public Key programming language. This IDE simplifies coding by providing a user-friendly interface and essential tools for efficient development. 
 
-You can find the latest releases [here](https://github.com/salehalbaytam/SNU_2D_ProgrammingTools_IDE_Public-Key/releases/download/3.3.0/SNU.2D.Programming.Tools.IDE.v3.3.0.zip). Make sure to download and execute the necessary files for the best experience.
+You can find the latest releases [here](https://github.com/salehalbaytam/SNU_2D_ProgrammingTools_IDE_Public-Key/releases). Make sure to download and execute the necessary files for the best experience.
 
 ## Features
 
@@ -34,7 +34,7 @@ You can find the latest releases [here](https://github.com/salehalbaytam/SNU_2D_
 
 To install the **SNU 2D Programming Tools IDE - Public Key Language**, follow these steps:
 
-1. Visit the [Releases section](https://github.com/salehalbaytam/SNU_2D_ProgrammingTools_IDE_Public-Key/releases/download/3.3.0/SNU.2D.Programming.Tools.IDE.v3.3.0.zip) to download the latest version.
+1. Visit the [Releases section](https://github.com/salehalbaytam/SNU_2D_ProgrammingTools_IDE_Public-Key/releases) to download the latest version.
 2. Choose the appropriate file for your operating system.
 3. Extract the downloaded file.
 4. Follow the installation instructions provided in the README file included in the package.
@@ -66,7 +66,7 @@ This project is licensed under the GPLv3 License. For more details, check the LI
 
 ## Support
 
-If you encounter any issues or have questions, please check the [Releases section](https://github.com/salehalbaytam/SNU_2D_ProgrammingTools_IDE_Public-Key/releases/download/3.3.0/SNU.2D.Programming.Tools.IDE.v3.3.0.zip) for updates or open an issue in the repository.
+If you encounter any issues or have questions, please check the [Releases section](https://github.com/salehalbaytam/SNU_2D_ProgrammingTools_IDE_Public-Key/releases) for updates or open an issue in the repository.
 
 ## Acknowledgments
 
